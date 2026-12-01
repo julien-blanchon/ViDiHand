@@ -16,6 +16,7 @@ gradio==5.50.0
 ninja
 nvdiffrast @ git+https://github.com/NVlabs/nvdiffrast@729261dc64c4241ea36efda84fbf532cc8b425b8
 flash-attn @ https://github.com/Dao-AILab/flash-attention/releases/download/v2.7.4.post1/flash_attn-2.7.4.post1+cu12torch2.7cxx11abiTRUE-cp310-cp310-linux_x86_64.whl#sha256=2d1819070504b6f9d8f117c453815835c6730a90b01aa25dca13f6d2b53c3f1e ; sys_platform == "linux" and platform_machine == "x86_64"
+vggtmu @ git+https://github.com/davnords/vggt-mu@9dbd4cac
 depth-anything-3 @ git+https://github.com/ByteDance-Seed/Depth-Anything-3@3d835ec1a5802d64a8b8b15f817a1ab54809bfe4
 addict==2.4.0
 einops==0.8.2

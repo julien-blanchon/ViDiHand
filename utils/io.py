@@ -21,6 +21,7 @@ HUB_FILES = {  # the checkpoints that download on first use: name in checkpoints
     "mano/MANO_RIGHT.pkl": ("WANG-XIXI/EgoHandBench", "dataset", "baselines/wilor/official/checkpoints/mano/MANO_RIGHT.pkl"),
     **{f"{model}/{name}": ("WANG-XIXI/ViDiHand", "model", f"{model}/{name}")
        for model in ("vidihand_v1", "vidihand_v2") for name in ("vdm.safetensors", "projector.safetensors")},
+    "vggtmu/vggtmu.pt": ("blanchon/vggtmu-egocentric", "model", "vggtmu.pt"),  # VGGT-mu fine-tuned on egocentric video
 }
 
 

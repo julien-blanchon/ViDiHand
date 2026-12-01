@@ -60,6 +60,8 @@ format of [datasets/sample/](datasets/sample/):
 - [iPhone Hardware SDK](https://github.com/NTUYWANG103/Hand2World/tree/master/hand2world_demo/hand2world-cam)
 - [ViPE](https://github.com/nv-tlabs/vipe)
 - [Depth Anything 3](https://github.com/ByteDance-Seed/Depth-Anything-3)
+- [VGGT-μ](https://github.com/davnords/vggt-mu) fine-tuned on egocentric video ([weights](https://huggingface.co/blanchon/vggtmu-egocentric)):
+  `utils.camera.estimate_camera(video, fps, method="vggtmu")`
 - [MoGe](https://github.com/microsoft/MoGe)
 - [DROID-SLAM](https://github.com/princeton-vl/DROID-SLAM)
 
